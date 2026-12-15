@@ -512,3 +512,12 @@ html.srch-open{overflow:hidden}
 .footnote{font-size:.8rem;color:var(--muted);max-width:80ch;margin-top:22px;scroll-margin-top:110px}
 .footnote sup{color:var(--gold)}
 .tool-send[hidden],.tool-status[hidden],.form-status[hidden],.tool-result[hidden]{display:none!important}
+
+.faq-list{max-width:78ch}
+.faq-item{border-bottom:1px solid var(--divider);padding:0}
+.faq-item summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:600;color:var(--navy);position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:6px;top:18px;font-size:1.4rem;color:var(--gold);line-height:1}
+.faq-item[open] summary::after{content:"\2212"}
+.faq-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.faq-item p{margin:0 0 22px;max-width:70ch}
