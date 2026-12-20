@@ -111,7 +111,7 @@
 
       <p class="eyebrow" style="margin:34px 0 18px">Key dates</p>
       <ul>
-        <li><strong>1 January 2027:</strong> CBAM starts and record keeping begins.</li>
+        <li id="cbam-start"><strong>1 January 2027:</strong> <span id="cbam-start-text">CBAM starts and record keeping begins.</span></li>
         <li><strong>By 1 January 2028:</strong> registration opens, backdated if you met the threshold.</li>
         <li><strong>31 May 2028:</strong> first return and payment, covering 1 January to 31 December 2027.</li>
         <li><strong>From 2028:</strong> quarterly returns, due two months after each quarter end.</li>
@@ -168,6 +168,14 @@
     Registered in England &amp; Wales. Telford, Shropshire. &copy; 2026 Themis Professional Services Limited. &nbsp;|&nbsp; <a href="/privacy.html">Privacy &amp; cookies</a></p>
   </div>
 </footer>
+<script>
+(function(){
+  var el=document.getElementById('cbam-start-text');
+  if(el && new Date() >= new Date(2027,0,1)){
+    el.textContent='CBAM has started and you should already be keeping records.';
+  }
+})();
+</script>
 <script src="/js/themis.js"></script>
 <script src="/js/analytics.js"></script>
 <script src="/js/search.js" defer></script>
